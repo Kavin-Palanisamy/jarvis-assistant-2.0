@@ -85,7 +85,7 @@ News queries now run Gemini Grounded Search and DuckDuckGo news simultaneously i
 ## ⚡ Quick Start
 
 ```bash
-git clone https://github.com/FatihMakes/Mark-L.git
+git clone https://github.com/Kavin-Palanisamy/jarvis-assistant-2.0.git
 cd JARVIS 2.0
 pip install -r requirements.txt
 python main.py
