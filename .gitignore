@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Sensitive Configuration & Keys
+config/api_keys.json
+config/certs/
+memory/long_term.json
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
