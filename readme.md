@@ -86,7 +86,7 @@ News queries now run Gemini Grounded Search and DuckDuckGo news simultaneously i
 
 ```bash
 git clone https://github.com/FatihMakes/Mark-L.git
-cd Mark-L
+cd JARVIS 2.0
 pip install -r requirements.txt
 python main.py
 ```
