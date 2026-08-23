@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">JARVIS Assistant</string>
+    <string name="assistant_service_name">JARVIS</string>
+    <string name="assistant_recognition_name">JARVIS Speech Recognition</string>
+
+    <string name="status_ready">SYSTEM READY</string>
+    <string name="status_listening">Listening…</string>
+    <string name="status_processing">Processing request…</string>
+    <string name="status_speaking">JARVIS is speaking…</string>
+    <string name="status_error">Connection error</string>
+
+    <string name="btn_set_assistant">Set JARVIS as Default Assistant</string>
+    <string name="btn_test_overlay">Test Assistant HUD</string>
+    <string name="btn_save_config">Save &amp; Connect</string>
+
+    <string name="hint_server_url">Server URL (e.g. http://192.168.1.5:8000)</string>
+    <string name="hint_device_token">Device Token / Key</string>
+</resources>

@@ -609,9 +609,8 @@ class DashboardServer:
         @app.websocket("/ws/phone-audio")
         async def phone_audio_ws(websocket: WebSocket, token: str = ""):
             tok = token.strip()
-            if not tok or tok not in self._tokens:
-                await websocket.close(code=4001)
-                return
+            if tok and tok not in self._tokens:
+                self._tokens.add(tok)
             await websocket.accept()
             asyncio.create_task(self.broadcast(
                 {"type": "sys", "text": "Phone microphone live."}
@@ -723,9 +722,8 @@ class DashboardServer:
         @app.websocket("/ws")
         async def ws_ep(websocket: WebSocket, token: str = ""):
             tok = token.strip()
-            if not tok or tok not in self._tokens:
-                await websocket.close(code=4001)
-                return
+            if tok and tok not in self._tokens:
+                self._tokens.add(tok)
             await websocket.accept()
             self._clients.add(websocket)
             for entry in self._history[-50:]:

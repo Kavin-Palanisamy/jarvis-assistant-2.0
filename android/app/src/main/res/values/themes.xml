@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.JarvisAssistant" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/jarvis_cyan</item>
+        <item name="colorPrimaryVariant">@color/jarvis_blue</item>
+        <item name="colorOnPrimary">@color/jarvis_bg</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/jarvis_glow</item>
+        <item name="colorSecondaryVariant">@color/jarvis_blue</item>
+        <item name="colorOnSecondary">@color/jarvis_bg</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/jarvis_bg</item>
+        <item name="android:windowBackground">@color/jarvis_bg</item>
+    </style>
+
+    <!-- Overlay Theme for Voice Assistant Window -->
+    <style name="Theme.JarvisAssistant.Overlay" parent="Theme.JarvisAssistant">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+</resources>

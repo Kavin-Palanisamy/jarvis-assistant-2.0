@@ -17,6 +17,13 @@ config/api_keys.json
 config/certs/
 memory/long_term.json
 
+# Android Build Artifacts
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+
 # IDE & OS files
 .vscode/
 .idea/
